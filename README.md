@@ -1,18 +1,7 @@
-## Getting Started
+Compilation of 3 ASCII arts to be displayed randomly in terminal
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
-
-## Folder Structure
-
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Credits to:
+- Khairi Bennet for his mouse https://github.com/pixel-house20/scroll-art/blob/main/src/ascii2.java;
+- David Porres for his boat https://github.com/davidporres/davidporres-scroll-art;
+- Brendan Truong for his burger https://github.com/brendantruong/ASCII-Proj;
+- Ms. Feng for her terminal width code https://github.com/ifenghm/scroll-art/blob/main/src/ScrollArtWithClasses.java;
